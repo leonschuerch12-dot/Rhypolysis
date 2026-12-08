@@ -7,11 +7,9 @@
   <meta name="description" content="RHYPOS 40HC: Müll verwerten, wo er entsteht. Vollautomatische, mobile Pyrolyse-Anlage für unvorsortierten Restmüll im 40-Fuß-Container.">
   <link rel="icon" type="image/jpeg" href="logo-mark.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
 </head>
 <body>
 
@@ -26,7 +24,7 @@
 
         <button class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="main-nav">Menü</button>
 
-        <nav class="main-nav" id="main-nav">
+        <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
           <a href="#prozess-story">Prozess</a>
           <a href="#simulation">3D-Anlage</a>
           <a href="#system">Technik</a>
@@ -39,7 +37,7 @@
   </header>
 
   <main>
-    <!-- Hero -->
+    <!-- HERO -->
     <section class="hero">
       <div class="container">
         <div class="hero-grid">
@@ -50,7 +48,7 @@
               Vollautomatische Pyrolyse für unvorsortierten Restmüll – schlüsselfertig im 40-Fuß-Container. Bis zu 80 % geringere Entsorgungskosten.
             </p>
             <div class="hero-actions">
-              <a href="#simulation" class="btn-primary">3D-Modell öffnen</a>
+              <a href="#simulation" class="btn-primary">3D-Simulation öffnen</a>
               <a href="#prozess-story" class="btn-secondary">Prozess ansehen</a>
             </div>
           </div>
@@ -81,18 +79,13 @@
       </div>
     </section>
 
-    <!-- Studio Render Showcase with Scroll Parallax -->
+    <!-- HERO SHOWCASE -->
     <section class="hero-showcase">
       <div class="container">
-        <div class="showcase-frame reveal">
-          <img
-            src="assets/rhypos-40hc-render.jpg"
-            alt="RHYPOS 40HC Containeranlage im Schnitt"
-            class="showcase-img"
-            id="parallax-hero-img"
-          >
+        <div class="showcase-frame reveal is-visible">
+          <img src="assets/rhypos-40hc-render.jpg" alt="RHYPOS 40HC Containeranlage im Schnitt" class="showcase-img" id="parallax-hero-img">
         </div>
-        <div class="showcase-caption-bar reveal reveal-delay-1">
+        <div class="showcase-caption-bar reveal reveal-delay-1 is-visible">
           <div class="caption-tags">
             <span class="caption-tag"><strong>LINIE:</strong> 11,75 m · 6 Stationen</span>
             <span class="caption-tag"><strong>GANG:</strong> 0,90 m</span>
@@ -103,29 +96,29 @@
       </div>
     </section>
 
-    <!-- Animated KPI Counter Strip -->
+    <!-- KPI STRIP -->
     <section class="kpi-strip" id="kpi-strip" aria-label="Leistungskennzahlen">
-      <div class="kpi-cell reveal">
+      <div class="kpi-cell reveal is-visible">
         <div class="kpi-number"><span class="counter" data-target="80" data-decimals="0">80</span> %</div>
         <div class="kpi-desc">Weniger Entsorgungskosten</div>
       </div>
-      <div class="kpi-cell reveal reveal-delay-1">
+      <div class="kpi-cell reveal reveal-delay-1 is-visible">
         <div class="kpi-number"><span class="counter" data-target="90" data-decimals="0">90</span> %</div>
         <div class="kpi-desc">Weniger Müllvolumen</div>
       </div>
-      <div class="kpi-cell reveal reveal-delay-2">
+      <div class="kpi-cell reveal reveal-delay-2 is-visible">
         <div class="kpi-number"><span class="counter" data-target="100" data-decimals="0">100</span> %</div>
         <div class="kpi-desc">Sortenreines Fe &amp; Al</div>
       </div>
-      <div class="kpi-cell reveal reveal-delay-3">
+      <div class="kpi-cell reveal reveal-delay-3 is-visible">
         <div class="kpi-number"><span class="counter" data-target="650" data-decimals="0">650</span> °C</div>
         <div class="kpi-desc">Autotherme Pyrolyse</div>
       </div>
     </section>
 
-    <!-- Minimalist Vision Quote -->
+    <!-- VISION BANNER -->
     <section class="vision-banner">
-      <div class="container reveal">
+      <div class="container reveal is-visible">
         <p class="vision-quote">
           «Null Müllexport. Autarke, saubere Regionen direkt an der Quelle.»
         </p>
@@ -133,10 +126,10 @@
       </div>
     </section>
 
-    <!-- Scrollytelling Process Sequence -->
+    <!-- PROZESS STORY -->
     <section class="scrolly-section" id="prozess-story">
       <div class="container">
-        <div class="section-header reveal">
+        <div class="section-header reveal is-visible">
           <div>
             <span class="eyebrow">Prozess</span>
             <h2 class="section-title">Vier Stufen. Vollautomatisch.</h2>
@@ -157,77 +150,70 @@
               <span class="scrolly-step-num">02 / SORTIERUNG &amp; TROCKNUNG</span>
               <h3>Fe/Al-Abscheidung &amp; Abwärme-Trockner</h3>
               <p>
-                Steinert Magnet und Wirbelstrom trennen Metalle sortenrein ab. Die Thermoschnecke trocknet mit Reaktorabwärme.
+                Steinert Magnet und Wirbelstrom trennen Metalle sortenrein über eigene Rutschen ab. Die Thermoschnecke trocknet mit Reaktorabwärme.
               </p>
             </article>
 
             <article class="scrolly-step" data-step="2">
-              <span class="scrolly-step-num">03 / PYROLYSE &amp; STEUERUNG</span>
-              <h3>500–650 °C Reaktor &amp; Eigengas-Kreislauf</h3>
+              <span class="scrolly-step-num">03 / PYROLYSE &amp; GASSPEICHER</span>
+              <h3>500–650 °C Reaktor &amp; Überschuss-Gasabnahme</h3>
               <p>
-                Gasdicht über Coperion-Schleusen. Synthesegas wird im Zyklon gereinigt und befeuert den Reaktor autotherm – gesteuert per Siemens S7-1500.
+                Gasdicht über Coperion-Zellradschleusen. Synthesegas befeuert den Reaktor autotherm – Überschussgas wird gepuffert und über die Übergabestation in Flaschenbündel abgefüllt.
               </p>
             </article>
 
             <article class="scrolly-step" data-step="3">
               <span class="scrolly-step-num">04 / AUSTRAG</span>
-              <h3>Kühlung &amp; Ø 50 mm Koks-Briketts</h3>
+              <h3>Kühlung &amp; Brikett-Austrag in Absetzcontainer</h3>
               <p>
-                Wasserkühlung auf &lt; 50 °C, danach presst die WEIMA TH 500 den Kohlenstoff zu festen Briketts direkt in den Behälter.
+                Wasserkühlung auf &lt; 50 °C, danach presst die WEIMA TH 500 den Kohlenstoff zu festen Briketts über das Austragsband direkt in den grossen Absetzcontainer.
               </p>
             </article>
           </div>
 
-          <div class="scrolly-stage reveal">
+          <div class="scrolly-stage reveal is-visible">
             <div class="stage-viewport">
-              <!-- Slide 0: Blender Render Step 1 -->
               <div class="stage-slide active" data-slide="0">
                 <img src="assets/step-01-shredder.png" alt="Schritt 1: Schienen-Kipper und 4-Wellen-Zerkleinerer im Container">
               </div>
-
-              <!-- Slide 1: Blender Render Step 2 -->
               <div class="stage-slide" data-slide="1">
                 <img src="assets/step-02-sorting-dryer.png" alt="Schritt 2: Steigband, Überbandmagnet, Wirbelstromabscheider und Doppelmantel-Trockner">
               </div>
-
-              <!-- Slide 2: Blender Render Step 3 -->
               <div class="stage-slide" data-slide="2">
                 <img src="assets/step-03-reactor.png" alt="Schritt 3: Pyrolysereaktor, Gas-Rückführung, Zyklon und Rittal Schaltschrank">
               </div>
-
-              <!-- Slide 3: Blender Render Step 4 -->
               <div class="stage-slide" data-slide="3">
                 <img src="assets/step-04-briquettes.png" alt="Schritt 4: Brikettierpresse und Austrag der Koks-Briketts">
               </div>
             </div>
             <div class="stage-caption">
               <strong id="stage-caption-code">STUFE 01 / 04</strong>
-              <span id="stage-caption-text">Schienen-Kipper &amp; UNTHA 4-Wellen-Zerkleinerer</span>
+              <span id="stage-caption-text">Schienen-Kipper &amp; 4-Wellen-Zerkleinerer</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Interactive 3D Plant Explorer -->
+    <!-- INTERACTIVE BLENDER 3D VIDEO SIMULATION -->
     <section class="explorer-section" id="simulation">
       <div class="container">
-        <div class="section-header reveal">
+        <div class="section-header reveal is-visible">
           <div>
-            <span class="eyebrow">3D-Prototyp</span>
+            <span class="eyebrow">3D-Simulation (Blender)</span>
             <h2 class="section-title">Rhypos 40HC im Detail</h2>
             <p class="section-subtitle">
-              11,75 m Prozesslinie · 0,90 m Wartungsgang · Frei drehbar im Browser.
+              11,75 m Prozesslinie · Synchronisierter Materialfluss · Module direkt im Video anklicken zum Zoomen.
             </p>
           </div>
           <div class="viewer-toolbar">
-            <button class="tool-btn active" id="btn-shell" onclick="toggleShell()">Container: Ein</button>
+            <button class="tool-btn active" id="btn-hotspots" onclick="toggleHotspots()">Hotspots: Ein</button>
             <button class="tool-btn active" id="btn-flow" onclick="toggleFlow()">Animation: Aktiv</button>
             <button class="tool-btn" onclick="selectStation('all')">Gesamtansicht</button>
           </div>
         </div>
 
-        <div class="workbench reveal">
+        <div class="workbench reveal is-visible">
           <div class="station-tabs" role="tablist" aria-label="Anlagenstationen">
             <button class="station-tab active" data-key="all" onclick="selectStation('all')">
               <span class="tab-num">00</span>
@@ -251,7 +237,7 @@
             </button>
             <button class="station-tab" data-key="syngas" onclick="selectStation('syngas')">
               <span class="tab-num">05</span>
-              <span class="tab-name">Zyklon &amp; SPS</span>
+              <span class="tab-name">Gasspeicher &amp; SPS</span>
             </button>
             <button class="station-tab" data-key="output" onclick="selectStation('output')">
               <span class="tab-num">06</span>
@@ -261,18 +247,77 @@
 
           <div class="workbench-body">
             <div class="canvas-wrapper">
-              <div id="three-canvas"></div>
-              <div class="canvas-overlay-top">
-                <div class="status-pill" id="status-state">ANSICHT: GESAMTSYSTEM</div>
-                <div class="controls-hint">Links drehen · Rechts verschieben · Scrollen zoomen</div>
+              <div class="video-stage show-hotspots" id="video-stage">
+                <div class="video-zoom-layer" id="video-zoom-layer">
+                  <video
+                    id="plant-video"
+                    class="plant-video"
+                    src="assets/Rhypos_40HC_Simulation.mp4"
+                    autoplay
+                    loop
+                    muted
+                    playsinline
+                    preload="auto">
+                    Dein Browser unterstützt das HTML5-Videoformat leider nicht.
+                  </video>
+
+                  <!-- Clickable Module Hotspots directly on the Blender video -->
+                  <button class="video-hotspot" data-key="shredder"
+                    style="left: 5%; top: 26%; width: 20%; height: 37%;"
+                    onclick="event.stopPropagation(); selectStation('shredder')"
+                    aria-label="01 Kipper und Schredder vergrössern">
+                    <span class="hotspot-badge">01 Kipper &amp; Schredder</span>
+                  </button>
+
+                  <button class="video-hotspot" data-key="separator"
+                    style="left: 25.5%; top: 35%; width: 14.5%; height: 28%;"
+                    onclick="event.stopPropagation(); selectStation('separator')"
+                    aria-label="02 Fe/Al-Sortierung vergrössern">
+                    <span class="hotspot-badge">02 Magnet &amp; Fe/Al</span>
+                  </button>
+
+                  <button class="video-hotspot" data-key="dryer"
+                    style="left: 40%; top: 37%; width: 10.5%; height: 25%;"
+                    onclick="event.stopPropagation(); selectStation('dryer')"
+                    aria-label="03 Trocknung und Zellradschleuse vergrössern">
+                    <span class="hotspot-badge">03 Trockner &amp; Schleuse</span>
+                  </button>
+
+                  <button class="video-hotspot" data-key="reactor"
+                    style="left: 50.5%; top: 32%; width: 18%; height: 30%;"
+                    onclick="event.stopPropagation(); selectStation('reactor')"
+                    aria-label="04 Pyrolysereaktor vergrössern">
+                    <span class="hotspot-badge">04 Pyrolysereaktor</span>
+                  </button>
+
+                  <button class="video-hotspot" data-key="syngas"
+                    style="left: 68.5%; top: 29%; width: 14.5%; height: 33%;"
+                    onclick="event.stopPropagation(); selectStation('syngas')"
+                    aria-label="05 Zyklon, Gasspeicher und Überschuss-Export vergrössern">
+                    <span class="hotspot-badge">05 Gasspeicher &amp; SPS</span>
+                  </button>
+
+                  <button class="video-hotspot" data-key="output"
+                    style="left: 78%; top: 39%; width: 20.5%; height: 24%;"
+                    onclick="event.stopPropagation(); selectStation('output')"
+                    aria-label="06 Brikettierpresse und Absetzcontainer vergrössern">
+                    <span class="hotspot-badge">06 Briketts &amp; Container</span>
+                  </button>
+                </div>
               </div>
+
+              <div class="canvas-overlay-top">
+                <div class="status-pill" id="status-state">ANSICHT: GESAMTSYSTEM (40FT HC)</div>
+                <div class="video-hint-pill" id="zoom-hint">Modul anklicken zum Zoomen</div>
+              </div>
+
               <div class="canvas-legend">
                 <div class="legend-item"><span class="swatch" style="background:#a8a29e;"></span> Restmüll</div>
                 <div class="legend-item"><span class="swatch" style="background:#a16207;"></span> Granulat (&lt;25 mm)</div>
                 <div class="legend-item"><span class="swatch" style="background:#0284c7;"></span> Fe &amp; Al</div>
                 <div class="legend-item"><span class="swatch" style="background:#dc2626;"></span> Pyrolyse (550 °C)</div>
-                <div class="legend-item"><span class="swatch" style="background:#16a34a;"></span> Synthesegas</div>
-                <div class="legend-item"><span class="swatch" style="background:#1c1917;"></span> Briketts</div>
+                <div class="legend-item"><span class="swatch" style="background:#16a34a;"></span> Syngas &amp; Speicher</div>
+                <div class="legend-item"><span class="swatch" style="background:#1c1917;"></span> Koks-Briketts</div>
               </div>
             </div>
 
@@ -280,7 +325,9 @@
               <div>
                 <span class="inspector-code" id="insp-code">BAUGRUPPE 00 / 06</span>
                 <h3 class="inspector-title" id="insp-title">Rhypos 40HC Gesamtanlage</h3>
-                <p class="inspector-desc" id="insp-desc"></p>
+                <p class="inspector-desc" id="insp-desc">
+                  Alle sechs Industriemodule auf 11,75 m Prozesslänge im 40ft High-Cube ISO-Container mit 0,90 m Wartungsgang, externer Syngas-Überschussabnahme (Flaschenbündel) und Brikett-Austragsband direkt in den grossen Absetzcontainer.
+                </p>
                 <div class="inspector-specs" id="insp-specs"></div>
               </div>
               <div class="inspector-nav">
@@ -293,10 +340,10 @@
       </div>
     </section>
 
-    <!-- USP / Why Rhypos -->
+    <!-- VORTEILE -->
     <section class="content-section" id="system">
       <div class="container">
-        <div class="section-header reveal">
+        <div class="section-header reveal is-visible">
           <div>
             <span class="eyebrow">Vorteile</span>
             <h2 class="section-title">Warum Rhypos</h2>
@@ -304,63 +351,55 @@
         </div>
 
         <div class="process-list">
-          <article class="process-step reveal">
+          <article class="process-step reveal is-visible">
             <span class="step-index">01 — 0 % VORSORTIERUNG</span>
             <h3>Echter Restmüll</h3>
-            <p>
-              Verarbeitet feuchten, unvorsortierten Hausmüll direkt aus der Sammlung.
-            </p>
+            <p>Verarbeitet feuchten, unvorsortierten Hausmüll direkt aus der Sammlung.</p>
           </article>
-          <article class="process-step reveal reveal-delay-1">
+          <article class="process-step reveal reveal-delay-1 is-visible">
             <span class="step-index">02 — MOBIL &amp; SOFORT</span>
             <h3>Kein Müllexport</h3>
-            <p>
-              Ersetzt teure Schiffstransporte auf Inseln wie Korfu, Kreta und den Kykladen.
-            </p>
+            <p>Ersetzt teure Schiffstransporte auf Inseln wie Korfu, Kreta und den Kykladen.</p>
           </article>
-          <article class="process-step reveal reveal-delay-2">
+          <article class="process-step reveal reveal-delay-2 is-visible">
             <span class="step-index">03 — AUTOTHERM</span>
             <h3>Energie &amp; Rohstoffe</h3>
-            <p>
-              100 % Fe &amp; Al sortenrein, Eigengas-Betrieb und bis zu 90 % weniger Volumen.
-            </p>
+            <p>100 % Fe &amp; Al sortenrein, Eigengas-Betrieb + Überschuss-Gasverkauf und bis zu 90 % weniger Volumen.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Revenue & Market Model -->
+    <!-- GESCHÄFTSMODELL -->
     <section class="content-section" id="ertrag">
       <div class="container">
         <div class="split-layout">
-          <div class="split-intro reveal">
+          <div class="split-intro reveal is-visible">
             <span class="eyebrow">Geschäftsmodell</span>
             <h2 class="section-title">Drei Ertragssäulen.</h2>
-            <p>
-              Für Inselgemeinden, abgelegene Kommunen und Resorts in Griechenland und Südosteuropa.
-            </p>
+            <p>Für Inselgemeinden, abgelegene Kommunen und Resorts in Griechenland und Südosteuropa.</p>
           </div>
 
           <div class="revenue-items">
-            <div class="revenue-item reveal">
+            <div class="revenue-item reveal is-visible">
               <div class="rev-num">01 /</div>
               <div>
                 <h3>Kauf &amp; Saison-Leasing («Waste-as-a-Service»)</h3>
                 <p>Ab dem ersten Monat günstiger als Deponie und Schiffstransport.</p>
               </div>
             </div>
-            <div class="revenue-item reveal reveal-delay-1">
+            <div class="revenue-item reveal reveal-delay-1 is-visible">
               <div class="rev-num">02 /</div>
               <div>
                 <h3>100 % Metall-Recycling (Fe &amp; Al)</h3>
                 <p>Direktverkauf der sortenrein abgeschiedenen Metalle.</p>
               </div>
             </div>
-            <div class="revenue-item reveal reveal-delay-2">
+            <div class="revenue-item reveal reveal-delay-2 is-visible">
               <div class="rev-num">03 /</div>
               <div>
-                <h3>Energie &amp; Ø 50 mm Briketts</h3>
-                <p>Verkauf von Pyrolysekoks-Briketts sowie Strom und Wärme.</p>
+                <h3>Überschuss-Syngas &amp; Ø 50 mm Briketts</h3>
+                <p>Verkauf von gepuffertem Überschussgas in Flaschenbündeln sowie Pyrolysekoks-Briketts.</p>
               </div>
             </div>
           </div>
@@ -368,10 +407,10 @@
       </div>
     </section>
 
-    <!-- Smart Hybrid Sourcing & Phases -->
+    <!-- UMSETZUNG -->
     <section class="content-section" id="planung">
       <div class="container">
-        <div class="section-header reveal">
+        <div class="section-header reveal is-visible">
           <div>
             <span class="eyebrow">Umsetzung</span>
             <h2 class="section-title">Smart Hybrid Sourcing &amp; Roadmap</h2>
@@ -379,7 +418,7 @@
         </div>
 
         <div class="roadmap-grid">
-          <div class="panel-card reveal">
+          <div class="panel-card reveal is-visible">
             <span class="capital-badge">Pilotcontainer: 200'000 – 380'000 CHF</span>
             <h3>Europäische Kernmodule</h3>
             <p>CE- und ATEX-zertifizierte Industriemaschinen kombiniert mit optimiertem Containerbau.</p>
@@ -395,7 +434,7 @@
             </div>
           </div>
 
-          <div class="panel-card reveal reveal-delay-1">
+          <div class="panel-card reveal reveal-delay-1 is-visible">
             <h3>Entwicklungsphasen</h3>
             <p>Digitale 3D-Absicherung vor dem Bau der ersten Pilotanlage.</p>
             <div class="kv-table">
@@ -436,1344 +475,237 @@
     </div>
   </footer>
 
-  <!-- ================================================================= -->
-  <!-- SCROLL CHOREOGRAPHY, PARALLAX, COUNTERS & SCROLLYTELLING          -->
-  <!-- ================================================================= -->
   <script>
+    // =========================================================
+    // 1. HEADER, SCROLL PROGRESS & SCROLLYTELLING STEPS
+    // =========================================================
+    const header = document.getElementById('site-header');
+    const scrollProgress = document.getElementById('scroll-progress');
     const mobileBtn = document.getElementById('mobile-menu-btn');
     const mainNav = document.getElementById('main-nav');
+
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const pct = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight);
+      if (scrollProgress) scrollProgress.style.transform = `scaleX(${Math.min(1, Math.max(0, pct))})`;
+      if (header) header.classList.toggle('scrolled', window.scrollY > 24);
+    }, { passive: true });
+
     if (mobileBtn && mainNav) {
       mobileBtn.addEventListener('click', () => {
-        const isOpen = mainNav.classList.toggle('open');
-        mobileBtn.setAttribute('aria-expanded', String(isOpen));
-      });
-      mainNav.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', () => {
-          mainNav.classList.remove('open');
-          mobileBtn.setAttribute('aria-expanded', 'false');
-        });
+        const open = mainNav.classList.toggle('open');
+        mobileBtn.setAttribute('aria-expanded', String(open));
       });
     }
 
-    const progressEl = document.getElementById('scroll-progress');
-    const headerEl = document.getElementById('site-header');
-    const parallaxImg = document.getElementById('parallax-hero-img');
-
-    function handleScroll() {
-      const scrollTop = window.scrollY;
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const progress = docHeight > 0 ? Math.min(scrollTop / docHeight, 1) : 0;
-      if (progressEl) progressEl.style.transform = `scaleX(${progress})`;
-      if (headerEl) headerEl.classList.toggle('scrolled', scrollTop > 12);
-
-      if (parallaxImg) {
-        const rect = parallaxImg.parentElement.getBoundingClientRect();
-        if (rect.bottom > 0 && rect.top < window.innerHeight) {
-          const ratio = (window.innerHeight - rect.top) / (window.innerHeight + rect.height);
-          const scale = 1.07 - ratio * 0.07;
-          const yShift = (ratio - 0.5) * -16;
-          parallaxImg.style.transform = `scale(${scale.toFixed(4)}) translateY(${yShift.toFixed(1)}px)`;
-        }
-      }
-    }
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    handleScroll();
-
-    const revealEls = document.querySelectorAll('.reveal');
-    const revealObs = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          revealObs.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    revealEls.forEach(el => revealObs.observe(el));
-
-    const counterEls = document.querySelectorAll('.counter');
-    const counterObs = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        const el = entry.target;
-        const target = parseFloat(el.getAttribute('data-target'));
-        const decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
-        const duration = 1100;
-        const start = performance.now();
-
-        function tick(now) {
-          const t = Math.min((now - start) / duration, 1);
-          const eased = 1 - Math.pow(1 - t, 3);
-          el.textContent = (target * eased).toFixed(decimals).replace('.', ',');
-          if (t < 1) requestAnimationFrame(tick);
-        }
-        requestAnimationFrame(tick);
-        counterObs.unobserve(el);
-      });
-    }, { threshold: 0.5 });
-    counterEls.forEach(el => counterObs.observe(el));
-
-    const STAGE_CAPTIONS = [
-      { code: "STUFE 01 / 04", text: "Schienen-Kipper & UNTHA 4-Wellen-Zerkleinerer" },
-      { code: "STUFE 02 / 04", text: "Steigband, Magnet, Wirbelstrom & Trockner" },
-      { code: "STUFE 03 / 04", text: "Pyrolysereaktor, Zyklon & Rittal SPS" },
-      { code: "STUFE 04 / 04", text: "Brikettierpresse & Ø 50 mm Koks-Briketts" }
+    const stepCaptions = [
+      { code: 'STUFE 01 / 04', text: 'Schienen-Kipper & 4-Wellen-Zerkleinerer' },
+      { code: 'STUFE 02 / 04', text: 'Fe/Al-Sortierung & Abwärme-Trockner' },
+      { code: 'STUFE 03 / 04', text: 'Pyrolysereaktor, Gasspeicher & SPS-Steuerung' },
+      { code: 'STUFE 04 / 04', text: 'Brikettierpresse & Austrag in Absetzcontainer' },
     ];
 
-    const scrollySteps = document.querySelectorAll('.scrolly-step');
-    const stageSlides = document.querySelectorAll('.stage-slide');
-    const capCode = document.getElementById('stage-caption-code');
-    const capText = document.getElementById('stage-caption-text');
-
-    function activateScrollyStep(idx) {
-      scrollySteps.forEach((s, i) => s.classList.toggle('active', i === idx));
-      stageSlides.forEach((sl, i) => sl.classList.toggle('active', i === idx));
-      if (STAGE_CAPTIONS[idx]) {
-        if (capCode) capCode.textContent = STAGE_CAPTIONS[idx].code;
-        if (capText) capText.textContent = STAGE_CAPTIONS[idx].text;
-      }
-    }
-
-    scrollySteps.forEach((step, idx) => {
-      step.addEventListener('click', () => activateScrollyStep(idx));
+    document.querySelectorAll('.scrolly-step').forEach((card) => {
+      card.addEventListener('click', () => {
+        const idx = Number(card.dataset.step);
+        document.querySelectorAll('.scrolly-step').forEach((c) => c.classList.toggle('active', Number(c.dataset.step) === idx));
+        document.querySelectorAll('.stage-slide').forEach((s) => s.classList.toggle('active', Number(s.dataset.slide) === idx));
+        const cap = stepCaptions[idx];
+        if (cap) {
+          document.getElementById('stage-caption-code').textContent = cap.code;
+          document.getElementById('stage-caption-text').textContent = cap.text;
+        }
+      });
     });
 
-    const stepObs = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const idx = parseInt(entry.target.getAttribute('data-step'), 10);
-          activateScrollyStep(idx);
-        }
-      });
-    }, { rootMargin: '-38% 0px -38% 0px', threshold: 0.05 });
-    scrollySteps.forEach(step => stepObs.observe(step));
+    // =========================================================
+    // 2. INTERACTIVE BLENDER VIDEO SIMULATION (ZOOM + HOTSPOTS)
+    // =========================================================
+    const STATION_ORDER = ['all', 'shredder', 'separator', 'dryer', 'reactor', 'syngas', 'output'];
 
-    const navLinks = document.querySelectorAll('.main-nav a:not(.nav-cta)');
-    const spySections = ['prozess-story', 'simulation', 'system', 'ertrag', 'planung']
-      .map(id => document.getElementById(id))
-      .filter(Boolean);
-
-    const spyObs = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const id = entry.target.id;
-          navLinks.forEach(link => {
-            link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
-          });
-        }
-      });
-    }, { rootMargin: '-30% 0px -55% 0px' });
-    spySections.forEach(sec => spyObs.observe(sec));
-  </script>
-
-  <!-- ================================================================= -->
-  <!-- HIGH-REALISM RHYPOS 40HC THREE.JS DIGITAL TWIN                    -->
-  <!-- Procedural PBR Textures + Rear Vertical Rail Bin-Lifter Animation -->
-  <!-- ================================================================= -->
-  <script>
     const STATIONS = {
       all: {
-        code: "BAUGRUPPE 00 / 06",
-        state: "ANSICHT: GESAMTSYSTEM (40FT HC)",
-        title: "Rhypos 40HC Gesamtanlage",
-        desc: "Alle sechs Industriemodule auf 11,75 m Prozesslänge im 40ft High-Cube ISO-Container (12,03 × 2,35 × 2,69 m innen) mit 0,90 m Wartungsgang. Geschlossenes Dach; Beschickung am Heck über vertikale Schienen-Kippvorrichtung.",
+        code: 'BAUGRUPPE 00 / 06',
+        status: 'ANSICHT: GESAMTSYSTEM (40FT HC)',
+        title: 'Rhypos 40HC Gesamtanlage',
+        desc: 'Alle sechs Industriemodule auf 11,75 m Prozesslänge im 40ft High-Cube ISO-Container mit synchronisiertem Materialfluss, sichtbaren Coperion ZRD Zellradschleusen, Syngas-Pufferspeicher inkl. Überschuss-Abnahme und Brikett-Austragsband in den grossen Absetzcontainer.',
+        scale: 1.0,
+        origin: '50% 50%',
         specs: [
-          ["Innenraum (40ft HC)", "12,03 × 2,35 × 2,69 m"],
-          ["Prozesslinie / Gang", "11,75 m / 0,90 m Frontgang"],
-          ["Vorsortierung", "0 % erforderlich"],
-          ["Schutzstandard", "CE & ATEX (2× Coperion ZRD)"]
-        ],
-        cam: { x: -0.2, y: 4.1, z: 12.6 },
-        target: { x: -0.2, y: 1.3, z: 0.0 }
+          ['Innenraum (40ft HC)', '12,03 × 2,35 × 2,69 m'],
+          ['Prozesslinie / Gang', '11,75 m / 0,90 m Frontgang'],
+          ['Gas-Export', 'Puffertank + 12-Flaschen-Bündel'],
+          ['Schutzstandard', 'CE & ATEX (2× Coperion ZRD)']
+        ]
       },
       shredder: {
-        code: "BAUGRUPPE 01 / 06",
-        state: "01: SCHIENEN-KIPPER & UNTHA RS40",
-        title: "Heck-Schienenkipper & 4-Wellen-Schredder",
-        desc: "Wie im Rendering fährt die 1100L-Mülltonne am linken Containerende über vertikale Führungsschienen nach oben, kippt durch die Heck-Aufgabe in den Trichter und speist den UNTHA RS30/RS40 4-Wellen-Zerkleinerer (< 25 mm).",
+        code: 'BAUGRUPPE 01 / 06',
+        status: '01: SCHIENEN-KIPPER & UNTHA RS40',
+        title: 'Heck-Schienenkipper & 4-Wellen-Schredder',
+        desc: 'Die 1100L-Mülltonne fährt am linken Heck über vertikale Schienen hoch und kippt synchronisiert aus – nur während des Kippvorgangs fällt realistischer Restmüll (PET-Flaschen, Karton, Säcke, Holz, Dosen) in den Trichter auf die 4 gegenläufigen Messerwellen.',
+        scale: 2.15,
+        origin: '10% 47%',
         specs: [
-          ["Aufgabesystem", "Vertikaler Schienen-Hubkipper (1100L)"],
-          ["Zerkleinerer", "UNTHA RS40 (2,15 × 1,55 × 1,85 m)"],
-          ["Antrieb / Sieb", "30–45 kW · Korngröße < 25 mm"],
-          ["Containerdach", "100 % geschlossen (ISO-Norm)"]
-        ],
-        cam: { x: -6.8, y: 2.5, z: 5.2 },
-        target: { x: -5.4, y: 1.4, z: 0.0 }
+          ['Aufgabesystem', 'Vertikaler Schienen-Hubkipper (1100L)'],
+          ['Zerkleinerer', 'UNTHA RS40 (4-Wellen-Schredder)'],
+          ['Materialfluss', 'Takt-synchronisiert mit Kippzyklus'],
+          ['Korngrösse', '< 25 mm ohne Vorsortierung']
+        ]
       },
       separator: {
-        code: "BAUGRUPPE 02 / 06",
-        state: "02: STEINERT UME & EDDYC COMPACT",
-        title: "Steigband, Überbandmagnet & Wirbelstrom",
-        desc: "Das 2,20 m Stollen-Steigband (15°) fördert das Granulat unter dem abgehängten Steinert UME Überbandmagneten (Eisen) bis zur EddyC-Wirbelstromwalze (Aluminium). Beide Metalle fallen sortenrein in seitliche Euroboxen.",
+        code: 'BAUGRUPPE 02 / 06',
+        status: '02: STEINERT UME MAGNET & EDDYC',
+        title: 'Steigband, Überbandmagnet & Wirbelstrom',
+        desc: 'Der abgehängte Steinert UME Überbandmagnet zieht eisenhaltige Metallreste sichtbar vom Steigband nach oben ab und führt sie über eine eigene Edelstahlrutsche in den Fe-Rollcontainer. Am Bandkopf lenkt der rotierende Wirbelstromscheider Aluminium sauber in den Al-Container.',
+        scale: 2.55,
+        origin: '32% 51%',
         specs: [
-          ["Überbandmagnet", "Steinert UME (1,30 × 0,85 × 0,45 m)"],
-          ["Wirbelstrom", "Steinert EddyC 600 (1,60 × 0,95 m)"],
-          ["Abscheidung", "100 % sortenreines Fe & Al"],
-          ["Position X-Achse", "-3,75 m bis -1,45 m"]
-        ],
-        cam: { x: -2.4, y: 2.2, z: 4.1 },
-        target: { x: -2.5, y: 1.05, z: 0.1 }
+          ['Überbandmagnet', 'Steinert UME mit Quer-Austragsband'],
+          ['Wirbelstrom', 'Steinert EddyC Hochfrequenz-Polrad'],
+          ['Metall-Auslass', 'Edelstahl-Leitrutschen → Fe/Al-Container'],
+          ['Abscheidung', '100 % sortenreines Fe & Al']
+        ]
       },
       dryer: {
-        code: "BAUGRUPPE 03 / 06",
-        state: "03: DOPPELMANTEL-THERMOSCHNECKE",
-        title: "Abwärmegestützte Vortrocknung",
-        desc: "Isolierte Doppelmantel-Thermoschnecke (2,20 m, Ø 0,68 m) auf Sattelfüßen. Ein isoliertes Ø 0,16 m Heißgasrohr nutzt 100 % Reaktorabwärme zur Trocknung; Wasserdampf entweicht über den Brüdenabzug mit Kondensatfalle.",
+        code: 'BAUGRUPPE 03 / 06',
+        status: '03: THERMOSCHNECKE & ZELLRADSCHLEUSE',
+        title: 'Abwärme-Trockner & Einlass-Zellradschleuse',
+        desc: 'Die isolierte Doppelmantel-Thermoschnecke (mit Front-Sichtfenster) trocknet das metallfreie Granulat mit 100 % Reaktorabwärme. Am Ausgang dosiert die drehende 8-Kammer Coperion ZRD Zellradschleuse das Material gasdicht in den Pyrolysereaktor.',
+        scale: 2.75,
+        origin: '44.5% 51%',
         specs: [
-          ["Bauform", "Doppelmantel-Heizschnecke (L 2,20 m)"],
-          ["Durchmesser", "Ø 0,68 m (inkl. 80 mm Isolierung)"],
-          ["Wärmequelle", "100 % Reaktor-Abwärme (Ø 0,16 m)"],
-          ["Fremdenergie", "0 kW im Dauerbetrieb"]
-        ],
-        cam: { x: -0.35, y: 2.15, z: 3.9 },
-        target: { x: -0.35, y: 1.05, z: 0.0 }
+          ['Bauform', 'Doppelmantel-Heizschnecke (L 2,20 m)'],
+          ['Wärmequelle', '100 % Reaktor-Abwärme (0 kW extern)'],
+          ['Gasabschluss', 'Coperion ZRD 8-Kammer-Zellradschleuse'],
+          ['Brüdenabzug', 'Kondensatfalle & Dampfaustritt']
+        ]
       },
       reactor: {
-        code: "BAUGRUPPE 04 / 06",
-        state: "04: PYROLYSE-SCHNECKENREAKTOR",
-        title: "Kontinuierlicher Schnecken-Pyrolysereaktor",
-        desc: "Nach der gasdichten Coperion ZRD Zellradschleuse karbonisiert der Schneckenreaktor (Bauprinzip PYREG/Biogreen) das Granulat bei 500–650 °C unter 0 % O₂. Nach hinten versetzt für den 0,90 m breiten Bediengang.",
+        code: 'BAUGRUPPE 04 / 06',
+        status: '04: PYROLYSE-SCHNECKENREAKTOR',
+        title: 'Kontinuierlicher Schnecken-Pyrolysereaktor',
+        desc: 'Zwischen zwei drehenden, gasdichten Coperion ZRD Zellradschleusen karbonisiert die Förderschnecke das Granulat bei 500–650 °C unter 0 % O₂. Acht Syngas-Brennerdüsen unter dem Reaktorrohr halten den Prozess vollständig autotherm.',
+        scale: 2.45,
+        origin: '58.5% 49%',
         specs: [
-          ["Temperatur", "500 – 650 °C (sauerstofffrei)"],
-          ["Abmessungen", "3,20 × 1,20 × 1,95 m"],
-          ["Reaktorrohr", "Ø 0,55 m innen / Ø 0,95 m isoliert"],
-          ["Gasdichtheit", "2× Coperion ZRD Zellradschleusen"]
-        ],
-        cam: { x: 2.2, y: 2.25, z: 4.5 },
-        target: { x: 2.3, y: 1.15, z: -0.15 }
+          ['Temperatur', '500 – 650 °C (sauerstofffrei)'],
+          ['Beheizung', '8× Syngas-Brennerdüsen (autotherm)'],
+          ['Reaktorrohr', 'Ø 0,55 m innen / Ø 0,95 m isoliert'],
+          ['Gasdichtheit', '2× drehende Coperion ZRD Schleusen']
+        ]
       },
       syngas: {
-        code: "BAUGRUPPE 05 / 06",
-        state: "05: HEISSGAS-ZYKLON & RITTAL VX25",
-        title: "Synthesegas-Aufbereitung & SPS-Steuerung",
-        desc: "Der Edelstahl-Heißgaszyklon (Ø 0,45 × 1,55 m) entstaubt das Synthesegas und führt es über Flammensperre und Armaturen zurück zu den 7 Brennerdüsen. Vorne steht der Rittal VX25 Schaltschrank mit Siemens S7-1500 & Gaswarn-Zentrale.",
+        code: 'BAUGRUPPE 05 / 06',
+        status: '05: GASSPEICHER, VERKAUF & RITTAL SPS',
+        title: 'Zyklon, Syngas-Speicher & Überschuss-Abnahme',
+        desc: 'Das gereinigte Synthesegas aus Zyklon und Wäscher gelangt in den Druck-Puffertank. Der Eigenbedarf fliesst über die Flammensperre zurück zu den Brennern; überschüssiges Syngas wird über die externe Übergabestation gemessen und direkt in ein 12-Flaschen-Bündel zum Verkauf abgefüllt.',
+        scale: 2.25,
+        origin: '77% 47%',
         specs: [
-          ["Gasreinigung", "Zyklon Ø 0,45 m + Kondensator"],
-          ["Rückführung", "Ø 0,14 m Leitung + Flammensperre"],
-          ["Schaltschrank", "Rittal VX25 (0,80 × 0,50 × 1,80 m)"],
-          ["Automation", "Siemens S7-1500 · CO/CH₄/H₂-Sensorik"]
-        ],
-        cam: { x: 4.1, y: 2.2, z: 4.1 },
-        target: { x: 4.25, y: 1.25, z: 0.0 }
+          ['Gasreinigung', 'Heissgas-Zyklon + Wäscher/Kondensator'],
+          ['Zwischenspeicher', 'Vertikaler Syngas-Druckpuffertank'],
+          ['Überschuss-Verkauf', 'Messstation + 12-Flaschen-Bündel'],
+          ['Steuerung', 'Rittal VX25 · Siemens S7-1500 & ATEX']
+        ]
       },
       output: {
-        code: "BAUGRUPPE 06 / 06",
-        state: "06: KÜHLSCHNECKE & WEIMA TH 500",
-        title: "Koks-Kühlung & Brikettierpresse",
-        desc: "Die wassergekühlte Austragsschnecke (1,40 m, Ø 0,25 m) senkt den Pyrolysekoks von 550 °C auf < 50 °C. Die hydraulische WEIMA TH 500 Presse verdichtet ihn zu Ø 50 mm Briketts direkt in den Big-Bag vor den Containertüren.",
+        code: 'BAUGRUPPE 06 / 06',
+        status: '06: WEIMA TH 500 & ABSETZCONTAINER',
+        title: 'Koks-Kühlung, Brikettpresse & Grosscontainer',
+        desc: 'Nach der Auslass-Zellradschleuse senkt die wassergekühlte Schnecke den Pyrolysekoks auf < 50 °C. Die hydraulische WEIMA TH 500 verdichtet ihn zu Ø 50 mm Briketts, die über das ansteigende Austragsband direkt in einen grossen Absetzcontainer gefördert werden.',
+        scale: 2.35,
+        origin: '86% 52%',
         specs: [
-          ["Kühlschnecke", "L 1,40 m, Ø 0,25 m (550 °C → < 50 °C)"],
-          ["Presse", "WEIMA TH 500 (1,45 × 0,95 × 1,35 m)"],
-          ["Endprodukt", "Ø 50 mm Pyrolysekoks-Briketts"],
-          ["Austrag", "Führungskanal direkt in Big-Bag"]
-        ],
-        cam: { x: 6.4, y: 2.2, z: 4.2 },
-        target: { x: 5.3, y: 0.95, z: 0.0 }
+          ['Kühlschnecke', 'L 1,40 m (550 °C → < 50 °C)'],
+          ['Presse', 'Hydraulische WEIMA TH 500'],
+          ['Austrag', 'Steigendes Brikett-Austragsband'],
+          ['Sammelbehälter', 'Grosser Industrie-Absetzcontainer']
+        ]
       }
     };
 
-    const KEYS = ['all', 'shredder', 'separator', 'dryer', 'reactor', 'syngas', 'output'];
     let currentKey = 'all';
-    let shellVisible = true;
-    let flowActive = true;
-
-    let scene, camera, renderer, controls, raycaster, mouse;
-    let containerShellGroup;
-    const partMeshes = [];
-    const shredderRotors = [];
-    let reactorScrew, eddyRotor, coolingScrew, burnerLight;
-    let binCarriageGroup, binTiltGroup, binLidGroup;
-    const burnerFlames = [];
-    const wasteParticles = [];
-    const metalParticles = [];
-    const gasParticles = [];
-
-    const camTargetPos = new THREE.Vector3(-0.2, 4.1, 12.6);
-    const camLookAtPos = new THREE.Vector3(-0.2, 1.3, 0.0);
-
-    // =================================================================
-    // PROCEDURAL PBR CANVAS TEXTURES FOR REALISTIC INDUSTRIAL MATERIALS
-    // =================================================================
-    function createBrushedMetalTexture(baseHex, streakAlpha) {
-      const c = document.createElement('canvas');
-      c.width = 256; c.height = 256;
-      const ctx = c.getContext('2d');
-      ctx.fillStyle = baseHex;
-      ctx.fillRect(0, 0, 256, 256);
-      for (let i = 0; i < 420; i++) {
-        const y = Math.random() * 256;
-        const bright = Math.random() > 0.5 ? 255 : 40;
-        ctx.fillStyle = `rgba(${bright},${bright},${bright},${(Math.random() * streakAlpha).toFixed(3)})`;
-        ctx.fillRect(0, y, 256, 1 + Math.random() * 1.5);
-      }
-      const tex = new THREE.CanvasTexture(c);
-      tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
-      return tex;
-    }
-
-    function createCorrugatedBumpTexture() {
-      const c = document.createElement('canvas');
-      c.width = 256; c.height = 64;
-      const ctx = c.getContext('2d');
-      const grad = ctx.createLinearGradient(0, 0, 32, 0);
-      grad.addColorStop(0.0, '#222');
-      grad.addColorStop(0.25, '#eee');
-      grad.addColorStop(0.55, '#eee');
-      grad.addColorStop(0.8, '#222');
-      grad.addColorStop(1.0, '#222');
-      for (let x = 0; x < 256; x += 32) {
-        ctx.save();
-        ctx.translate(x, 0);
-        ctx.fillStyle = grad;
-        ctx.fillRect(0, 0, 32, 64);
-        ctx.restore();
-      }
-      const tex = new THREE.CanvasTexture(c);
-      tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
-      tex.repeat.set(14, 1);
-      return tex;
-    }
-
-    function createFloorTexture() {
-      const c = document.createElement('canvas');
-      c.width = 512; c.height = 128;
-      const ctx = c.getContext('2d');
-      ctx.fillStyle = '#252729';
-      ctx.fillRect(0, 0, 512, 128);
-      // Subtle diamond plate grip pattern
-      ctx.fillStyle = 'rgba(255,255,255,0.05)';
-      for (let x = 0; x < 512; x += 12) {
-        for (let y = 0; y < 128; y += 12) {
-          ctx.fillRect(x, y, 4, 2);
-          ctx.fillRect(x + 6, y + 6, 2, 4);
-        }
-      }
-      // 0.90m Front Maintenance Walkway Stripe (bottom edge of texture = +Z front)
-      ctx.fillStyle = '#2f3235';
-      ctx.fillRect(0, 82, 512, 46);
-      // Safety yellow/black hazard border
-      ctx.fillStyle = '#d97706';
-      ctx.fillRect(0, 78, 512, 5);
-      ctx.fillStyle = '#18181b';
-      for (let x = 0; x < 512; x += 24) {
-        ctx.fillRect(x, 78, 12, 5);
-      }
-      const tex = new THREE.CanvasTexture(c);
-      tex.anisotropy = 4;
-      return tex;
-    }
-
-    function createHmiTexture() {
-      const c = document.createElement('canvas');
-      c.width = 256; c.height = 192;
-      const ctx = c.getContext('2d');
-      ctx.fillStyle = '#0c1220';
-      ctx.fillRect(0, 0, 256, 192);
-      ctx.fillStyle = '#1e293b';
-      ctx.fillRect(0, 0, 256, 28);
-      ctx.fillStyle = '#e2e8f0';
-      ctx.font = 'bold 12px monospace';
-      ctx.fillText('RHYPOS S7-1500 // SCADA', 10, 18);
-      ctx.fillStyle = '#22c55e';
-      ctx.beginPath(); ctx.arc(236, 14, 5, 0, Math.PI * 2); ctx.fill();
-
-      ctx.strokeStyle = '#334155';
-      ctx.strokeRect(10, 38, 112, 62);
-      ctx.strokeRect(134, 38, 112, 62);
-      ctx.fillStyle = '#94a3b8';
-      ctx.font = '10px monospace';
-      ctx.fillText('REAKTOR TEMP', 18, 56);
-      ctx.fillText('O2-GEHALT', 142, 56);
-      ctx.fillStyle = '#f97316';
-      ctx.font = 'bold 24px monospace';
-      ctx.fillText('585 °C', 18, 86);
-      ctx.fillStyle = '#38bdf8';
-      ctx.fillText('0.00 %', 142, 86);
-
-      ctx.fillStyle = '#16a34a';
-      ctx.fillRect(10, 112, 236, 28);
-      ctx.fillStyle = '#ffffff';
-      ctx.font = 'bold 12px monospace';
-      ctx.fillText('STATUS: AUTOTHERM AKTIV', 34, 130);
-
-      ctx.fillStyle = '#64748b';
-      ctx.font = '10px monospace';
-      ctx.fillText('ATEX OK | ZRD 1&2 CLOSED | SYNGAS OK', 12, 168);
-      return new THREE.CanvasTexture(c);
-    }
-
-    let texBrushedSteel, texDarkSteel, texCorrugatedBump, texFloor, texHmi;
-
-    function initViewer() {
-      const container = document.getElementById('three-canvas');
-      if (!container || typeof THREE === 'undefined') return;
-      const w = container.clientWidth;
-      const h = container.clientHeight;
-
-      texBrushedSteel = createBrushedMetalTexture('#cfd0ca', 0.14);
-      texDarkSteel = createBrushedMetalTexture('#2e3136', 0.08);
-      texCorrugatedBump = createCorrugatedBumpTexture();
-      texFloor = createFloorTexture();
-      texHmi = createHmiTexture();
-
-      scene = new THREE.Scene();
-      scene.background = new THREE.Color(0xeae8e0);
-      scene.fog = new THREE.Fog(0xeae8e0, 24, 50);
-
-      camera = new THREE.PerspectiveCamera(36, w / h, 0.1, 100);
-      camera.position.copy(camTargetPos);
-
-      renderer = new THREE.WebGLRenderer({ antialias: true });
-      renderer.setSize(w, h);
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-      renderer.shadowMap.enabled = true;
-      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-      renderer.toneMapping = THREE.ACESFilmicToneMapping;
-      renderer.toneMappingExposure = 1.08;
-      container.appendChild(renderer.domElement);
-
-      controls = new THREE.OrbitControls(camera, renderer.domElement);
-      controls.enableDamping = true;
-      controls.dampingFactor = 0.08;
-      controls.maxPolarAngle = Math.PI / 2 + 0.02;
-      controls.minDistance = 2.0;
-      controls.maxDistance = 24;
-
-      // Architectural Daylight Studio Lighting
-      scene.add(new THREE.HemisphereLight(0xffffff, 0xc7c4b8, 0.95));
-
-      const keyLight = new THREE.DirectionalLight(0xfffdf8, 1.35);
-      keyLight.position.set(9, 18, 13);
-      keyLight.castShadow = true;
-      keyLight.shadow.mapSize.width = 2048;
-      keyLight.shadow.mapSize.height = 2048;
-      keyLight.shadow.camera.near = 2;
-      keyLight.shadow.camera.far = 48;
-      keyLight.shadow.camera.left = -11;
-      keyLight.shadow.camera.right = 11;
-      keyLight.shadow.camera.top = 11;
-      keyLight.shadow.camera.bottom = -11;
-      scene.add(keyLight);
-
-      const fillLight = new THREE.DirectionalLight(0xdbeafe, 0.55);
-      fillLight.position.set(-12, 8, -8);
-      scene.add(fillLight);
-
-      burnerLight = new THREE.PointLight(0xff4500, 2.4, 4.8);
-      burnerLight.position.set(2.35, 0.65, -0.25);
-      scene.add(burnerLight);
-
-      const ground = new THREE.Mesh(
-        new THREE.PlaneGeometry(70, 70),
-        new THREE.MeshStandardMaterial({ color: 0xe4e2da, roughness: 0.96, metalness: 0.0 })
-      );
-      ground.rotation.x = -Math.PI / 2;
-      ground.position.y = -0.01;
-      ground.receiveShadow = true;
-      scene.add(ground);
-
-      const grid = new THREE.GridHelper(30, 30, 0xc5c2b6, 0xd8d5cb);
-      grid.position.y = 0.0;
-      scene.add(grid);
-
-      buildISOContainer();
-      buildShredderAndRearRailLifter();
-      buildSortingAssembly();
-      buildDryerAssembly();
-      buildReactorAssembly();
-      buildSyngasAssembly();
-      buildOutputAssembly();
-      buildProcessStreams();
-
-      raycaster = new THREE.Raycaster();
-      mouse = new THREE.Vector2();
-
-      let downCoord = { x: 0, y: 0 };
-      renderer.domElement.addEventListener('pointerdown', e => {
-        downCoord = { x: e.clientX, y: e.clientY };
-      });
-      renderer.domElement.addEventListener('pointerup', e => {
-        if (Math.hypot(e.clientX - downCoord.x, e.clientY - downCoord.y) < 5) {
-          pickMesh(e);
-        }
-      });
-
-      window.addEventListener('resize', onResize);
-      selectStation('all');
-      renderLoop();
-    }
-
-    function addPart(mesh, key) {
-      mesh.castShadow = true;
-      mesh.receiveShadow = true;
-      mesh.userData.station = key;
-      mesh.userData.baseHex = mesh.material.color ? mesh.material.color.getHex() : 0xffffff;
-      mesh.userData.baseOpacity = mesh.material.opacity !== undefined ? mesh.material.opacity : 1;
-      mesh.userData.baseTrans = mesh.material.transparent || false;
-      partMeshes.push(mesh);
-      return mesh;
-    }
-
-    // =================================================================
-    // 40ft ISO High-Cube Container (Matching Charcoal Render Aesthetic)
-    // =================================================================
-    function buildISOContainer() {
-      containerShellGroup = new THREE.Group();
-
-      const frameSteel = new THREE.MeshStandardMaterial({
-        map: texDarkSteel,
-        color: 0x32363b,
-        roughness: 0.45,
-        metalness: 0.65
-      });
-      const castingSteel = new THREE.MeshStandardMaterial({
-        color: 0x4b5056,
-        roughness: 0.35,
-        metalness: 0.8
-      });
-
-      // Floor with diamond-plate + 0.90m safety walkway strip
-      const floor = new THREE.Mesh(
-        new THREE.BoxGeometry(12.19, 0.10, 2.44),
-        new THREE.MeshStandardMaterial({ map: texFloor, roughness: 0.65, metalness: 0.35 })
-      );
-      floor.position.set(0, 0.09, 0);
-      floor.receiveShadow = true;
-      scene.add(floor);
-
-      for (let x = -5.85; x <= 5.85; x += 0.65) {
-        const joist = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.08, 2.44), frameSteel);
-        joist.position.set(x, 0.04, 0);
-        scene.add(joist);
-      }
-
-      // 8 ISO Corner Castings
-      const xs = [-6.05, 6.05];
-      const ys = [0.11, 2.81];
-      const zs = [-1.17, 1.17];
-
-      xs.forEach(x => ys.forEach(y => zs.forEach(z => {
-        const casting = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.22, 0.22), castingSteel);
-        casting.position.set(x, y, z);
-        containerShellGroup.add(casting);
-      })));
-
-      // Structural Corner Pillars & Rails
-      xs.forEach(x => zs.forEach(z => {
-        const pillar = new THREE.Mesh(new THREE.BoxGeometry(0.13, 2.70, 0.13), frameSteel);
-        pillar.position.set(x, 1.46, z);
-        containerShellGroup.add(pillar);
-      }));
-
-      ys.forEach(y => zs.forEach(z => {
-        const rail = new THREE.Mesh(new THREE.BoxGeometry(12.10, 0.12, 0.12), frameSteel);
-        rail.position.set(0, y, z);
-        containerShellGroup.add(rail);
-      }));
-
-      ys.forEach(y => xs.forEach(x => {
-        const cross = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.12, 2.34), frameSteel);
-        cross.position.set(x, y, 0);
-        containerShellGroup.add(cross);
-      }));
-
-      // Corrugated Rear Wall & Closed Roof with Bump Map
-      const corrugatedMat = new THREE.MeshStandardMaterial({
-        color: 0x35393e,
-        bumpMap: texCorrugatedBump,
-        bumpScale: 0.04,
-        roughness: 0.55,
-        metalness: 0.55,
-        transparent: true,
-        opacity: 0.26
-      });
-
-      const backWall = new THREE.Mesh(new THREE.BoxGeometry(11.98, 2.60, 0.06), corrugatedMat);
-      backWall.position.set(0, 1.45, -1.175);
-      containerShellGroup.add(backWall);
-
-      const roofSheet = new THREE.Mesh(new THREE.BoxGeometry(11.98, 0.06, 2.34), corrugatedMat);
-      roofSheet.position.set(0, 2.74, 0);
-      containerShellGroup.add(roofSheet);
-
-      // Left Rear End Wall (lower half closed, upper intake opening framed in Terracotta for rail bin-lifter!)
-      const leftWallLower = new THREE.Mesh(new THREE.BoxGeometry(0.06, 1.15, 2.30), corrugatedMat);
-      leftWallLower.position.set(-6.05, 0.72, 0);
-      containerShellGroup.add(leftWallLower);
-
-      const hatchFrameMat = new THREE.MeshStandardMaterial({ color: 0xc4451c, roughness: 0.4, metalness: 0.5 });
-      const hatchTop = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.06, 1.38), hatchFrameMat);
-      hatchTop.position.set(-6.05, 2.58, 0);
-      containerShellGroup.add(hatchTop);
-      const hatchBot = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.06, 1.38), hatchFrameMat);
-      hatchBot.position.set(-6.05, 1.32, 0);
-      containerShellGroup.add(hatchBot);
-
-      // Opened Right-End Double Cargo Doors
-      [-1.17, 1.17].forEach((dz, idx) => {
-        const doorGroup = new THREE.Group();
-        doorGroup.position.set(6.05, 1.45, dz);
-        doorGroup.rotation.y = idx === 0 ? 0.35 : -0.35;
-        const doorLeaf = new THREE.Mesh(new THREE.BoxGeometry(1.12, 2.60, 0.05), corrugatedMat);
-        doorLeaf.position.set(0.56, 0, 0);
-        doorGroup.add(doorLeaf);
-        const lockBar = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, 2.55, 8), castingSteel);
-        lockBar.position.set(0.95, 0, idx === 0 ? -0.04 : 0.04);
-        doorGroup.add(lockBar);
-        containerShellGroup.add(doorGroup);
-      });
-
-      scene.add(containerShellGroup);
-    }
-
-    // =================================================================
-    // 01: REAR VERTICAL RAIL BIN-LIFTER (ANIMATED!) + UNTHA RS40
-    // Matches assets/rhypos-40hc-render.jpg exactly!
-    // =================================================================
-    function buildShredderAndRearRailLifter() {
-      const k = 'shredder';
-      const darkSteel = new THREE.MeshStandardMaterial({ map: texDarkSteel, color: 0x2a2d31, roughness: 0.45, metalness: 0.7 });
-      const brushedSteel = new THREE.MeshStandardMaterial({ map: texBrushedSteel, color: 0xd6d7d2, roughness: 0.28, metalness: 0.85 });
-      const midSteel = new THREE.MeshStandardMaterial({ map: texBrushedSteel, color: 0x6b6f75, roughness: 0.38, metalness: 0.75 });
-      const binCharcoal = new THREE.MeshStandardMaterial({ color: 0x4b5157, roughness: 0.55, metalness: 0.15 });
-      const wheelBlack = new THREE.MeshStandardMaterial({ color: 0x161614, roughness: 0.85 });
-
-      // --- REAR END VERTICAL RAIL LIFTING TOWER (at X = -6.16m, matching generated render) ---
-      [-0.50, 0.50].forEach(rz => {
-        // Vertical C-channel steel guide rails
-        const rail = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.11, 2.74, 0.09), darkSteel), k);
-        rail.position.set(-6.18, 1.38, rz);
-        scene.add(rail);
-
-        // Hydraulic lift cylinder beside rail
-        const cyl = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.032, 0.032, 2.15, 12), brushedSteel), k);
-        cyl.position.set(-6.26, 1.15, rz);
-        scene.add(cyl);
-      });
-      // Rail cross-braces & top pulley beam
-      [0.20, 1.35, 2.70].forEach(ry => {
-        const brace = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.10, 0.09, 1.12), darkSteel), k);
-        brace.position.set(-6.18, ry, 0);
-        scene.add(brace);
-      });
-
-      // --- ANIMATED LIFT CARRIAGE + 1100L 4-WHEELED MUNICIPAL BIN ---
-      binCarriageGroup = new THREE.Group();
-      binCarriageGroup.position.set(-6.22, 0.55, 0); // Animates Y from 0.55 up to 2.15!
-      scene.add(binCarriageGroup);
-
-      // Sliding steel carriage plate
-      const carriagePlate = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.38, 1.08), darkSteel), k);
-      binCarriageGroup.add(carriagePlate);
-
-      // Pivot group for tipping over the rail into the rear intake!
-      binTiltGroup = new THREE.Group();
-      binTiltGroup.position.set(0.04, 0.12, 0);
-      binCarriageGroup.add(binTiltGroup);
-
-      // Lifting fork arms gripping the bin trunnions
-      [-0.46, 0.46].forEach(az => {
-        const arm = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.07, 0.06), darkSteel), k);
-        arm.position.set(-0.34, -0.05, az);
-        binTiltGroup.add(arm);
-      });
-
-      // 1100L Municipal Waste Bin Body (realistic proportions + ribs + wheels)
-      const binBody = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.84, 0.92, 1.14), binCharcoal), k);
-      binBody.position.set(-0.54, -0.02, 0);
-      binTiltGroup.add(binBody);
-
-      // Upper rim collar
-      const binCollar = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.90, 0.08, 1.20), darkSteel), k);
-      binCollar.position.set(-0.54, 0.42, 0);
-      binTiltGroup.add(binCollar);
-
-      // 4 Caster Wheels under the bin
-      [-0.82, -0.26].forEach(wx => {
-        [-0.44, 0.44].forEach(wz => {
-          const wheel = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 0.045, 14), wheelBlack), k);
-          wheel.rotation.x = Math.PI / 2;
-          wheel.position.set(wx, -0.54, wz);
-          binTiltGroup.add(wheel);
-        });
-      });
-
-      // Hinged Lid (swings open when tipping!)
-      binLidGroup = new THREE.Group();
-      binLidGroup.position.set(-0.96, 0.46, 0); // Hinge on back edge of bin
-      const lidMesh = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.88, 0.06, 1.18), binCharcoal), k);
-      lidMesh.position.set(0.44, 0.03, 0);
-      binLidGroup.add(lidMesh);
-      binTiltGroup.add(binLidGroup);
-
-      // --- INTERNAL UNTHA RS40 4-SHAFT SHREDDER (X = -5.75 to -3.85) ---
-      [-5.55, -4.05].forEach(lx => {
-        [-0.56, 0.56].forEach(lz => {
-          const leg = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.51, 0.14), darkSteel), k);
-          leg.position.set(lx, 0.395, lz);
-          scene.add(leg);
-        });
-      });
-      const subFrame = addPart(new THREE.Mesh(new THREE.BoxGeometry(1.75, 0.10, 1.32), darkSteel), k);
-      subFrame.position.set(-4.80, 0.65, 0);
-      scene.add(subFrame);
-
-      // Stainless Discharge Chute onto conveyor
-      const chute = addPart(new THREE.Mesh(new THREE.BoxGeometry(1.25, 0.28, 0.72), brushedSteel), k);
-      chute.position.set(-4.35, 0.50, 0);
-      chute.rotation.z = -0.18;
-      scene.add(chute);
-
-      // Cutting Chamber Housing
-      const chamber = addPart(new THREE.Mesh(new THREE.BoxGeometry(1.58, 0.72, 1.28), midSteel), k);
-      chamber.position.set(-4.80, 1.06, 0);
-      scene.add(chamber);
-
-      // 4 Intermeshing Toothed Cutter Shafts (Brushed Steel Hexagonal Blades)
-      [-5.18, -4.92, -4.66, -4.40].forEach((sx, idx) => {
-        const rotorGroup = new THREE.Group();
-        rotorGroup.position.set(sx, 1.38, 0);
-
-        const axle = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.065, 0.065, 1.18, 12), brushedSteel), k);
-        axle.rotation.x = Math.PI / 2;
-        rotorGroup.add(axle);
-
-        for (let z = -0.48; z <= 0.48; z += 0.10) {
-          const cutter = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.135, 0.135, 0.042, 6), brushedSteel), k);
-          cutter.rotation.x = Math.PI / 2;
-          cutter.rotation.z = z * 5;
-          cutter.position.z = z;
-          rotorGroup.add(cutter);
-        }
-        scene.add(rotorGroup);
-        shredderRotors.push({ group: rotorGroup, dir: idx % 2 === 0 ? 1 : -1 });
-      });
-
-      // Sloped Brushed Stainless Intake Hopper (open toward rear rail hatch at X = -6.05)
-      const hopperRight = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.88, 1.24), brushedSteel), k);
-      hopperRight.position.set(-4.04, 1.88, 0);
-      scene.add(hopperRight);
-      const hopperBack = addPart(new THREE.Mesh(new THREE.BoxGeometry(1.56, 0.88, 0.06), brushedSteel), k);
-      hopperBack.position.set(-4.80, 1.88, -0.62);
-      scene.add(hopperBack);
-      const hopperFront = addPart(new THREE.Mesh(new THREE.BoxGeometry(1.56, 0.88, 0.06), brushedSteel), k);
-      hopperFront.position.set(-4.80, 1.88, 0.62);
-      scene.add(hopperFront);
-      // Rear sloped receiving apron toward X=-6.05
-      const rearApron = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.68, 0.06, 1.20), brushedSteel), k);
-      rearApron.position.set(-5.78, 1.56, 0);
-      rearApron.rotation.z = -0.42;
-      scene.add(rearApron);
-
-      // Dual Finned Drive Motors on rear side of chamber (Z = -0.82)
-      [-5.15, -4.45].forEach(mx => {
-        const gb = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.28, 0.30, 0.24), darkSteel), k);
-        gb.position.set(mx, 1.05, -0.76);
-        scene.add(gb);
-        const mot = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.15, 0.34, 16), midSteel), k);
-        mot.rotation.x = Math.PI / 2;
-        mot.position.set(mx, 1.05, -0.96);
-        scene.add(mot);
-      });
-    }
-
-    // =================================================================
-    // 02: Cleated Conveyor + Steinert UME + EddyC (-3.75 to -1.45)
-    // =================================================================
-    function buildSortingAssembly() {
-      const k = 'separator';
-      const frameMat = new THREE.MeshStandardMaterial({ map: texDarkSteel, color: 0x3b3e42, roughness: 0.45, metalness: 0.7 });
-      const beltMat = new THREE.MeshStandardMaterial({ color: 0x1c1d1f, roughness: 0.92 });
-      const metalMat = new THREE.MeshStandardMaterial({ map: texBrushedSteel, color: 0xd0d1cc, roughness: 0.28, metalness: 0.85 });
-      const steinertYellow = new THREE.MeshStandardMaterial({ color: 0xd97706, roughness: 0.4, metalness: 0.4 });
-
-      const conveyorGroup = new THREE.Group();
-      conveyorGroup.position.set(-2.65, 0.90, 0);
-      conveyorGroup.rotation.z = 0.30;
-
-      const chassis = addPart(new THREE.Mesh(new THREE.BoxGeometry(2.28, 0.14, 0.74), frameMat), k);
-      conveyorGroup.add(chassis);
-
-      const belt = addPart(new THREE.Mesh(new THREE.BoxGeometry(2.20, 0.04, 0.60), beltMat), k);
-      belt.position.y = 0.08;
-      conveyorGroup.add(belt);
-
-      for (let x = -1.0; x <= 1.0; x += 0.22) {
-        const cleat = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.025, 0.04, 0.56), frameMat), k);
-        cleat.position.set(x, 0.11, 0);
-        conveyorGroup.add(cleat);
-      }
-      scene.add(conveyorGroup);
-
-      [-3.45, -1.75].forEach((sx, idx) => {
-        const h = idx === 0 ? 0.52 : 1.05;
-        const leg = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.08, h, 0.64), frameMat), k);
-        leg.position.set(sx, 0.14 + h / 2, 0);
-        scene.add(leg);
-      });
-
-      const magBlock = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.86, 0.42, 1.24), steinertYellow), k);
-      magBlock.position.set(-2.70, 1.66, 0.06);
-      scene.add(magBlock);
-
-      [-3.05, -2.35].forEach(gx => {
-        [-0.45, 0.52].forEach(gz => {
-          const rod = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 0.84, 8), metalMat), k);
-          rod.position.set(gx, 2.28, gz);
-          scene.add(rod);
-        });
-      });
-
-      eddyRotor = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.19, 0.19, 0.68, 22), metalMat), k);
-      eddyRotor.rotation.x = Math.PI / 2;
-      eddyRotor.position.set(-1.50, 1.22, 0);
-      scene.add(eddyRotor);
-
-      const splitter = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.03, 0.62), metalMat), k);
-      splitter.position.set(-1.32, 0.96, 0.25);
-      splitter.rotation.z = 0.75;
-      scene.add(splitter);
-
-      // Pull-out Euro Steel Bins (Fe & Al)
-      [-2.70, -1.65].forEach((bx, idx) => {
-        const binMat = new THREE.MeshStandardMaterial({
-          color: idx === 0 ? 0x2563eb : 0x64748b,
-          roughness: 0.45,
-          metalness: 0.6
-        });
-        const bin = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.75, 0.58, 0.66), binMat), k);
-        bin.position.set(bx, 0.43, 0.74);
-        scene.add(bin);
-      });
-    }
-
-    // =================================================================
-    // 03: Double-Walled Thermal Drying Screw (-1.45 to +0.75, y = 1.05)
-    // =================================================================
-    function buildDryerAssembly() {
-      const k = 'dryer';
-      const jacketMat = new THREE.MeshStandardMaterial({ map: texBrushedSteel, color: 0xd8d9d4, roughness: 0.25, metalness: 0.86 });
-      const flangeMat = new THREE.MeshStandardMaterial({ map: texDarkSteel, color: 0x3b3e42, roughness: 0.4, metalness: 0.75 });
-      const ductMat = new THREE.MeshStandardMaterial({ map: texBrushedSteel, color: 0xa6a8a2, roughness: 0.32, metalness: 0.82 });
-
-      const barrel = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.34, 0.34, 2.20, 28), jacketMat), k);
-      barrel.rotation.z = Math.PI / 2;
-      barrel.position.set(-0.35, 1.05, 0);
-      scene.add(barrel);
-
-      // 4 Bolted Pipe Flanges
-      [-1.30, -0.68, -0.02, 0.60].forEach(fx => {
-        const flange = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.40, 0.40, 0.06, 24), flangeMat), k);
-        flange.rotation.z = Math.PI / 2;
-        flange.position.set(fx, 1.05, 0);
-        scene.add(flange);
-      });
-
-      [-1.05, 0.35].forEach(sx => {
-        const saddle = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.70, 0.62), flangeMat), k);
-        saddle.position.set(sx, 0.49, 0);
-        scene.add(saddle);
-      });
-
-      const inHopper = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.18, 0.42, 4), jacketMat), k);
-      inHopper.rotation.y = Math.PI / 4;
-      inHopper.position.set(-1.35, 1.48, 0);
-      scene.add(inHopper);
-
-      const driveMotor = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.14, 0.36, 16), flangeMat), k);
-      driveMotor.rotation.z = Math.PI / 2;
-      driveMotor.position.set(-1.62, 1.05, 0);
-      scene.add(driveMotor);
-
-      // Insulated Hot-Gas Pipe with 90° Elbow from Reactor
-      const hotGasPipe = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 1.85, 16), ductMat), k);
-      hotGasPipe.rotation.z = Math.PI / 2;
-      hotGasPipe.position.set(0.45, 1.62, -0.35);
-      scene.add(hotGasPipe);
-
-      const hotGasDrop = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 0.45, 12), ductMat), k);
-      hotGasDrop.position.set(-0.45, 1.42, -0.35);
-      scene.add(hotGasDrop);
-
-      const vaporStack = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.65, 12), flangeMat), k);
-      vaporStack.position.set(-0.85, 1.65, 0);
-      scene.add(vaporStack);
-
-      const condTrap = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.24, 14), jacketMat), k);
-      condTrap.position.set(-0.85, 1.98, 0);
-      scene.add(condTrap);
-    }
-
-    // =================================================================
-    // 04: Continuous Auger Pyrolysis Reactor (+0.75 to +3.95, z=-0.25)
-    // =================================================================
-    function buildReactorAssembly() {
-      const k = 'reactor';
-      const zOff = -0.25;
-      const furnaceMat = new THREE.MeshStandardMaterial({ map: texDarkSteel, color: 0x26282b, roughness: 0.48, metalness: 0.72 });
-      const drumSteel = new THREE.MeshStandardMaterial({ map: texBrushedSteel, color: 0xd0d1cc, roughness: 0.22, metalness: 0.88, side: THREE.DoubleSide });
-      const ringMat = new THREE.MeshStandardMaterial({ color: 0x161614, roughness: 0.35, metalness: 0.85 });
-
-      const airlockIn = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 0.34, 18), ringMat), k);
-      airlockIn.rotation.x = Math.PI / 2;
-      airlockIn.position.set(0.80, 1.05, zOff * 0.5);
-      scene.add(airlockIn);
-
-      const airlockMotor = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.28, 12), furnaceMat), k);
-      airlockMotor.rotation.x = Math.PI / 2;
-      airlockMotor.position.set(0.80, 1.05, zOff * 0.5 + 0.28);
-      scene.add(airlockMotor);
-
-      const furnaceBox = addPart(new THREE.Mesh(new THREE.BoxGeometry(2.85, 0.81, 1.18), furnaceMat), k);
-      furnaceBox.position.set(2.38, 0.545, zOff);
-      scene.add(furnaceBox);
-
-      const glowMat = new THREE.MeshStandardMaterial({ color: 0xea580c, emissive: 0xc2410c, emissiveIntensity: 1.25 });
-      const sightGlass = addPart(new THREE.Mesh(new THREE.BoxGeometry(2.10, 0.16, 1.20), glowMat), k);
-      sightGlass.position.set(2.38, 0.62, zOff);
-      scene.add(sightGlass);
-
-      const outerTube = addPart(
-        new THREE.Mesh(new THREE.CylinderGeometry(0.475, 0.475, 2.85, 36, 1, false, 0, Math.PI * 1.55), drumSteel),
-        k
-      );
-      outerTube.rotation.z = Math.PI / 2;
-      outerTube.rotation.x = -0.6;
-      outerTube.position.set(2.38, 1.48, zOff);
-      scene.add(outerTube);
-
-      const screwGroup = new THREE.Group();
-      screwGroup.position.set(2.38, 1.48, zOff);
-
-      const coreMat = new THREE.MeshStandardMaterial({ color: 0xdc2626, emissive: 0x991b1b, emissiveIntensity: 0.85 });
-      const centerTube = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.14, 2.75, 16), coreMat), k);
-      centerTube.rotation.z = Math.PI / 2;
-      screwGroup.add(centerTube);
-
-      const bladeMat = new THREE.MeshStandardMaterial({ color: 0xf97316, emissive: 0xc2410c, emissiveIntensity: 0.55 });
-      for (let x = -1.25; x <= 1.25; x += 0.20) {
-        const flight = addPart(new THREE.Mesh(new THREE.TorusGeometry(0.27, 0.038, 8, 24), bladeMat), k);
-        flight.rotation.y = Math.PI / 2 + 0.22;
-        flight.position.x = x;
-        screwGroup.add(flight);
-      }
-      reactorScrew = screwGroup;
-      scene.add(reactorScrew);
-
-      [1.25, 2.38, 3.50].forEach(rx => {
-        const ring = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.51, 0.51, 0.10, 28), ringMat), k);
-        ring.rotation.z = Math.PI / 2;
-        ring.position.set(rx, 1.48, zOff);
-        scene.add(ring);
-      });
-
-      const reactorDrive = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.42, 0.42), furnaceMat), k);
-      reactorDrive.position.set(3.92, 1.48, zOff);
-      scene.add(reactorDrive);
-
-      const gasDome = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.125, 0.125, 0.45, 18), drumSteel), k);
-      gasDome.position.set(3.25, 2.12, zOff);
-      scene.add(gasDome);
-
-      for (let i = 0; i < 7; i++) {
-        const fMat = new THREE.MeshStandardMaterial({ color: 0xfbbf24, emissive: 0xea580c, emissiveIntensity: 1.45 });
-        const cone = new THREE.Mesh(new THREE.ConeGeometry(0.08, 0.26, 8), fMat);
-        cone.position.set(1.45 + i * 0.30, 0.85, zOff + 0.18);
-        scene.add(cone);
-        burnerFlames.push(cone);
-      }
-    }
-
-    // =================================================================
-    // 05: Cyclone + Syngas Return + Rittal VX25 with Live SCADA HMI
-    // =================================================================
-    function buildSyngasAssembly() {
-      const k = 'syngas';
-      const vesselMat = new THREE.MeshStandardMaterial({ map: texBrushedSteel, color: 0xb2b4ae, roughness: 0.28, metalness: 0.82 });
-      const darkSteel = new THREE.MeshStandardMaterial({ map: texDarkSteel, color: 0x26282b, roughness: 0.45, metalness: 0.7 });
-      const rittalGrey = new THREE.MeshStandardMaterial({ color: 0xd4d4d0, roughness: 0.35, metalness: 0.3 });
-      const pipeMat = new THREE.MeshStandardMaterial({ color: 0x16a34a, roughness: 0.3, metalness: 0.55 });
-
-      const cycloneCyl = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.225, 0.225, 1.05, 24), vesselMat), k);
-      cycloneCyl.position.set(4.35, 1.62, -0.55);
-      scene.add(cycloneCyl);
-
-      const cycloneCone = addPart(new THREE.Mesh(new THREE.ConeGeometry(0.225, 0.50, 24), darkSteel), k);
-      cycloneCone.rotation.x = Math.PI;
-      cycloneCone.position.set(4.35, 0.85, -0.55);
-      scene.add(cycloneCone);
-
-      const riserPipe = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 1.25, 14), vesselMat), k);
-      riserPipe.rotation.z = Math.PI / 2;
-      riserPipe.rotation.y = 0.25;
-      riserPipe.position.set(3.80, 2.25, -0.40);
-      scene.add(riserPipe);
-
-      const returnTop = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 2.15, 16), pipeMat), k);
-      returnTop.rotation.z = Math.PI / 2;
-      returnTop.position.set(3.28, 2.32, -0.55);
-      scene.add(returnTop);
-
-      const returnDrop = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 1.75, 16), pipeMat), k);
-      returnDrop.position.set(2.20, 1.45, -0.55);
-      scene.add(returnDrop);
-
-      const arrestor = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.22, 16), new THREE.MeshStandardMaterial({ color: 0xc4451c })), k);
-      arrestor.rotation.z = Math.PI / 2;
-      arrestor.position.set(3.15, 2.32, -0.55);
-      scene.add(arrestor);
-
-      // Rittal VX25 Cabinet with Detailed SCADA HMI Screen Texture
-      const rittalBox = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.80, 1.80, 0.50), rittalGrey), k);
-      rittalBox.position.set(4.35, 1.04, 0.65);
-      scene.add(rittalBox);
-
-      const hmiScreen = addPart(new THREE.Mesh(
-        new THREE.BoxGeometry(0.42, 0.30, 0.03),
-        new THREE.MeshStandardMaterial({ map: texHmi, roughness: 0.2, emissive: 0x1e293b, emissiveIntensity: 0.3 })
-      ), k);
-      hmiScreen.position.set(4.35, 1.46, 0.91);
-      scene.add(hmiScreen);
-
-      const eStop = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 0.05, 12), new THREE.MeshStandardMaterial({ color: 0xdc2626 })), k);
-      eStop.rotation.x = Math.PI / 2;
-      eStop.position.set(4.62, 1.22, 0.91);
-      scene.add(eStop);
-
-      const cableTray = addPart(new THREE.Mesh(new THREE.BoxGeometry(10.2, 0.05, 0.22), vesselMat), k);
-      cableTray.position.set(-0.3, 2.45, 0.78);
-      scene.add(cableTray);
-    }
-
-    // =================================================================
-    // 06: Airlock + Water-Cooled Auger + WEIMA TH 500 + Big-Bag
-    // =================================================================
-    function buildOutputAssembly() {
-      const k = 'output';
-      const steelMat = new THREE.MeshStandardMaterial({ map: texBrushedSteel, color: 0x9c9e98, roughness: 0.32, metalness: 0.78 });
-      const weimaBlue = new THREE.MeshStandardMaterial({ color: 0x1e3a8a, roughness: 0.42, metalness: 0.45 });
-      const bunkerMat = new THREE.MeshStandardMaterial({ map: texDarkSteel, color: 0x26282b, roughness: 0.5, metalness: 0.6 });
-      const charMat = new THREE.MeshStandardMaterial({ color: 0x141413, roughness: 0.95 });
-
-      const airlockOut = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.20, 0.20, 0.32, 16), bunkerMat), k);
-      airlockOut.rotation.x = Math.PI / 2;
-      airlockOut.position.set(3.95, 0.70, -0.15);
-      scene.add(airlockOut);
-
-      coolingScrew = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.125, 0.125, 1.40, 18), steelMat), k);
-      coolingScrew.rotation.z = Math.PI / 2 - 0.22;
-      coolingScrew.position.set(4.55, 0.68, -0.10);
-      scene.add(coolingScrew);
-
-      const blueHose = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.55, 8), new THREE.MeshStandardMaterial({ color: 0x0284c7 })), k);
-      blueHose.position.set(4.35, 0.45, 0.15);
-      scene.add(blueHose);
-      const redHose = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.55, 8), new THREE.MeshStandardMaterial({ color: 0xdc2626 })), k);
-      redHose.position.set(4.75, 0.45, 0.15);
-      scene.add(redHose);
-
-      const pressBody = addPart(new THREE.Mesh(new THREE.BoxGeometry(1.15, 0.92, 0.95), weimaBlue), k);
-      pressBody.position.set(5.30, 0.60, 0.0);
-      scene.add(pressBody);
-
-      const pressHopper = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.28, 0.44, 4), steelMat), k);
-      pressHopper.rotation.y = Math.PI / 4;
-      pressHopper.position.set(5.12, 1.28, 0.0);
-      scene.add(pressHopper);
-
-      const exitChute = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.75, 12), steelMat), k);
-      exitChute.rotation.z = Math.PI / 2 - 0.15;
-      exitChute.position.set(6.05, 0.85, 0.0);
-      scene.add(exitChute);
-
-      // Big-Bag with 4 Corner Lifting Loops
-      const bigBag = addPart(new THREE.Mesh(new THREE.BoxGeometry(0.86, 0.84, 0.86), new THREE.MeshStandardMaterial({ color: 0xe2e0d8, roughness: 0.88 })), k);
-      bigBag.position.set(6.55, 0.42, 0.0);
-      scene.add(bigBag);
-
-      [-0.36, 0.36].forEach(bx => {
-        [-0.36, 0.36].forEach(bz => {
-          const loop = addPart(new THREE.Mesh(new THREE.TorusGeometry(0.07, 0.015, 6, 12), new THREE.MeshStandardMaterial({ color: 0x2563eb })), k);
-          loop.position.set(6.55 + bx, 0.88, bz);
-          scene.add(loop);
-        });
-      });
-
-      for (let i = 0; i < 18; i++) {
-        const briq = addPart(new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 0.10, 10), charMat), k);
-        briq.position.set(
-          6.35 + (i % 3) * 0.18,
-          0.86 + Math.floor(i / 9) * 0.08,
-          -0.20 + ((i * 5) % 4) * 0.13
-        );
-        briq.rotation.set(i * 0.7, i * 0.4, 0.3);
-        scene.add(briq);
-      }
-    }
-
-    function buildProcessStreams() {
-      const geo = new THREE.DodecahedronGeometry(0.11, 0);
-      for (let i = 0; i < 42; i++) {
-        const mat = new THREE.MeshStandardMaterial({ color: 0xa8a29e, roughness: 0.7 });
-        const item = new THREE.Mesh(geo, mat);
-        item.castShadow = true;
-        item.userData = {
-          t: i / 42,
-          zOff: (Math.random() - 0.5) * 0.32,
-          spin: (Math.random() - 0.5) * 0.12,
-          initHex: [0xa8a29e, 0x78716c, 0x57534e, 0xd6d3d1][i % 4]
-        };
-        scene.add(item);
-        wasteParticles.push(item);
-      }
-
-      const metalGeo = new THREE.OctahedronGeometry(0.055, 0);
-      for (let i = 0; i < 10; i++) {
-        const isAl = i % 2 === 0;
-        const mMat = new THREE.MeshStandardMaterial({
-          color: isAl ? 0x0284c7 : 0xeab308,
-          metalness: 0.85,
-          roughness: 0.2
-        });
-        const m = new THREE.Mesh(metalGeo, mMat);
-        m.userData = { p: i / 10, isAl };
-        scene.add(m);
-        metalParticles.push(m);
-      }
-
-      const gasGeo = new THREE.SphereGeometry(0.045, 8, 8);
-      for (let i = 0; i < 14; i++) {
-        const gMat = new THREE.MeshStandardMaterial({
-          color: 0x16a34a,
-          emissive: 0x15803d,
-          emissiveIntensity: 0.8
-        });
-        const g = new THREE.Mesh(gasGeo, gMat);
-        g.userData = { p: i / 14 };
-        scene.add(g);
-        gasParticles.push(g);
-      }
-    }
-
-    function updateRearRailLifter(elapsed) {
-      if (!binCarriageGroup || !binTiltGroup || !binLidGroup) return;
-      // Smooth 9-second full lift -> tip -> dump -> return cycle
-      const cycle = (elapsed % 9.0) / 9.0;
-      let liftT = 0;
-      let tiltT = 0;
-
-      if (cycle < 0.30) {
-        // Lift up along vertical rail
-        liftT = cycle / 0.30;
-        liftT = liftT * liftT * (3 - 2 * liftT);
-      } else if (cycle < 0.48) {
-        // Tip inward over top rail into rear hopper
-        liftT = 1;
-        tiltT = (cycle - 0.30) / 0.18;
-        tiltT = tiltT * tiltT * (3 - 2 * tiltT);
-      } else if (cycle < 0.62) {
-        // Hold tipped while dumping
-        liftT = 1;
-        tiltT = 1;
-      } else if (cycle < 0.78) {
-        // Tilt back upright
-        liftT = 1;
-        tiltT = 1 - (cycle - 0.62) / 0.16;
-        tiltT = tiltT * tiltT * (3 - 2 * tiltT);
-      } else {
-        // Lower back down the rail
-        liftT = 1 - (cycle - 0.78) / 0.22;
-        liftT = liftT * liftT * (3 - 2 * liftT);
-      }
-
-      binCarriageGroup.position.y = 0.58 + liftT * 1.48; // 0.58m -> 2.06m
-      binTiltGroup.rotation.z = -tiltT * 2.18;          // Tips clockwise into X=-6.05 hatch!
-      binLidGroup.rotation.z = tiltT * 1.45;            // Hinged lid swings open
-    }
-
-    function updateStreams(elapsed) {
-      wasteParticles.forEach(item => {
-        item.userData.t += 0.0016;
-        if (item.userData.t > 1) item.userData.t = 0;
-
-        const t = item.userData.t;
-        item.rotation.x += item.userData.spin;
-        item.rotation.y += item.userData.spin;
-
-        if (t < 0.16) {
-          // 01: Pours in from rear rail hatch (-5.95, 2.2) into UNTHA shredder (-4.80, 0.7)
-          const lt = t / 0.16;
-          item.position.set(-5.95 + lt * 1.15, 2.15 - lt * 1.48, item.userData.zOff);
-          item.scale.set(1.15, 0.95, 1.05);
-          item.material.color.setHex(item.userData.initHex);
-          item.material.emissive.setHex(0x000000);
-        } else if (t < 0.35) {
-          const lt = (t - 0.16) / 0.19;
-          item.position.set(-3.75 + lt * 2.25, 0.58 + lt * 0.70, item.userData.zOff * 0.6);
-          item.scale.set(0.45, 0.45, 0.45);
-          item.material.color.setHex(0xa16207);
-          item.material.emissive.setHex(0x000000);
-        } else if (t < 0.53) {
-          const lt = (t - 0.35) / 0.18;
-          item.position.set(-1.35 + lt * 2.10, 1.05 + Math.sin(lt * 12) * 0.04, item.userData.zOff * 0.4);
-          item.scale.set(0.40, 0.40, 0.40);
-          item.material.color.setHex(0x854d0e);
-          item.material.emissive.setHex(0x000000);
-        } else if (t < 0.81) {
-          const lt = (t - 0.53) / 0.28;
-          const angle = lt * Math.PI * 6 + elapsed * 2;
-          item.position.set(0.85 + lt * 3.00, 1.48 + Math.sin(angle) * 0.16, -0.25 + Math.cos(angle) * 0.16);
-          item.scale.set(0.38, 0.38, 0.38);
-
-          if (lt < 0.65) {
-            item.material.color.setHex(0xef4444);
-            item.material.emissive.setHex(0xdc2626);
-            item.material.emissiveIntensity = 1.1;
-          } else {
-            item.material.color.setHex(0x27272a);
-            item.material.emissive.setHex(0x7c2d12);
-            item.material.emissiveIntensity = 0.25;
-          }
-        } else {
-          const lt = (t - 0.81) / 0.19;
-          item.position.set(4.00 + lt * 2.55, 0.85 - lt * 0.02, -0.05);
-          item.scale.set(0.48, 0.35, 0.48);
-          item.material.color.setHex(0x141413);
-          item.material.emissive.setHex(0x000000);
-        }
-      });
-
-      metalParticles.forEach(m => {
-        m.userData.p += 0.012;
-        if (m.userData.p > 1) m.userData.p = 0;
-        const p = m.userData.p;
-        const tx = m.userData.isAl ? -1.65 : -2.70;
-        m.position.set(tx + (1 - p) * 0.18, 1.45 - p * 0.90, p * 0.74);
-        m.rotation.x += 0.1;
-      });
-
-      gasParticles.forEach(g => {
-        g.userData.p += 0.014;
-        if (g.userData.p > 1) g.userData.p = 0;
-        const p = g.userData.p;
-        if (p < 0.6) {
-          const lp = p / 0.6;
-          g.position.set(4.35 - lp * 2.15, 2.32, -0.55);
-        } else {
-          const lp = (p - 0.6) / 0.4;
-          g.position.set(2.20, 2.32 - lp * 1.50, -0.55);
-        }
-      });
-    }
-
-    function pickMesh(event) {
-      const box = document.getElementById('three-canvas');
-      const rect = box.getBoundingClientRect();
-      mouse.x = ((event.clientX - rect.left) / box.clientWidth) * 2 - 1;
-      mouse.y = -((event.clientY - rect.top) / box.clientHeight) * 2 + 1;
-
-      raycaster.setFromCamera(mouse, camera);
-      const hits = raycaster.intersectObjects(partMeshes, false);
-      if (hits.length > 0 && hits[0].object.userData.station) {
-        selectStation(hits[0].object.userData.station);
-      }
-    }
+    let hotspotsVisible = true;
+    const videoEl = document.getElementById('plant-video');
+    const stageEl = document.getElementById('video-stage');
+    const zoomLayer = document.getElementById('video-zoom-layer');
+    const zoomHint = document.getElementById('zoom-hint');
 
     function selectStation(key) {
+      if (!STATIONS[key]) key = 'all';
       currentKey = key;
-      const data = STATIONS[key];
+      const st = STATIONS[key];
 
-      document.querySelectorAll('.station-tab').forEach(btn => {
-        btn.classList.toggle('active', btn.getAttribute('data-key') === key);
+      // Update tabs
+      document.querySelectorAll('.station-tab').forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.key === key);
       });
 
-      partMeshes.forEach(mesh => {
-        const mat = mesh.material;
-        if (key === 'all' || mesh.userData.station === key) {
-          if (mat.color) mat.color.setHex(mesh.userData.baseHex);
-          mat.transparent = mesh.userData.baseTrans;
-          mat.opacity = mesh.userData.baseOpacity;
-        } else {
-          mat.transparent = true;
-          mat.opacity = 0.14;
-        }
+      // Update hotspots
+      document.querySelectorAll('.video-hotspot').forEach((hs) => {
+        hs.classList.toggle('active', hs.dataset.key === key);
       });
 
-      camTargetPos.set(data.cam.x, data.cam.y, data.cam.z);
-      camLookAtPos.set(data.target.x, data.target.y, data.target.z);
+      // Smooth CSS zoom into the Blender video!
+      zoomLayer.style.transformOrigin = st.origin;
+      zoomLayer.style.transform = `scale(${st.scale})`;
+      stageEl.classList.toggle('is-zoomed', key !== 'all');
+      if (zoomHint) {
+        zoomHint.textContent = key === 'all' ? 'Modul anklicken zum Zoomen' : 'Klicken für Gesamtansicht';
+      }
 
-      document.getElementById('status-state').textContent = data.state;
-      document.getElementById('insp-code').textContent = data.code;
-      document.getElementById('insp-title').textContent = data.title;
-      document.getElementById('insp-desc').textContent = data.desc;
-
-      document.getElementById('insp-specs').innerHTML = data.specs.map(row => `
+      // Update status pill & inspector panel
+      document.getElementById('status-state').textContent = st.status;
+      document.getElementById('insp-code').textContent = st.code;
+      document.getElementById('insp-title').textContent = st.title;
+      document.getElementById('insp-desc').textContent = st.desc;
+      document.getElementById('insp-specs').innerHTML = st.specs.map(([k, v]) => `
         <div class="insp-spec-row">
-          <span class="insp-spec-key">${row[0]}</span>
-          <span class="insp-spec-val">${row[1]}</span>
+          <span class="insp-spec-key">${k}</span>
+          <span class="insp-spec-val">${v}</span>
         </div>
       `).join('');
     }
 
-    function stepStation(dir) {
-      const idx = KEYS.indexOf(currentKey);
-      const nextIdx = (idx + dir + KEYS.length) % KEYS.length;
-      selectStation(KEYS[nextIdx]);
-    }
-
-    function toggleShell() {
-      shellVisible = !shellVisible;
-      containerShellGroup.visible = shellVisible;
-      const btn = document.getElementById('btn-shell');
-      btn.classList.toggle('active', shellVisible);
-      btn.textContent = shellVisible ? "Container: Ein" : "Container: Aus";
+    function stepStation(delta) {
+      const idx = STATION_ORDER.indexOf(currentKey);
+      const next = (idx + delta + STATION_ORDER.length) % STATION_ORDER.length;
+      selectStation(STATION_ORDER[next]);
     }
 
     function toggleFlow() {
-      flowActive = !flowActive;
       const btn = document.getElementById('btn-flow');
-      btn.classList.toggle('active', flowActive);
-      btn.textContent = flowActive ? "Animation: Aktiv" : "Animation: Pausiert";
-    }
-
-    function onResize() {
-      const box = document.getElementById('three-canvas');
-      if (!box || !renderer || !camera) return;
-      camera.aspect = box.clientWidth / box.clientHeight;
-      camera.updateProjectionMatrix();
-      renderer.setSize(box.clientWidth, box.clientHeight);
-    }
-
-    const clock = new THREE.Clock();
-
-    function renderLoop() {
-      requestAnimationFrame(renderLoop);
-      const elapsed = clock.getElapsedTime();
-
-      camera.position.lerp(camTargetPos, 0.07);
-      controls.target.lerp(camLookAtPos, 0.09);
-      controls.update();
-
-      if (flowActive) {
-        updateRearRailLifter(elapsed);
-        shredderRotors.forEach(r => {
-          r.group.rotation.z += 0.045 * r.dir;
-        });
-        if (reactorScrew) reactorScrew.rotation.x += 0.025;
-        if (eddyRotor) eddyRotor.rotation.z -= 0.09;
-        if (coolingScrew) coolingScrew.rotation.x += 0.03;
-        if (burnerLight) burnerLight.intensity = 2.1 + Math.sin(elapsed * 14) * 0.35;
-
-        burnerFlames.forEach((f, idx) => {
-          f.scale.y = 0.85 + Math.sin(elapsed * 12 + idx) * 0.25;
-        });
-
-        updateStreams(elapsed);
+      if (videoEl.paused) {
+        videoEl.play();
+        btn.textContent = 'Animation: Aktiv';
+        btn.classList.add('active');
+      } else {
+        videoEl.pause();
+        btn.textContent = 'Animation: Pausiert';
+        btn.classList.remove('active');
       }
-
-      renderer.render(scene, camera);
     }
 
-    window.addEventListener('DOMContentLoaded', initViewer);
+    function toggleHotspots() {
+      hotspotsVisible = !hotspotsVisible;
+      const btn = document.getElementById('btn-hotspots');
+      stageEl.classList.toggle('show-hotspots', hotspotsVisible);
+      btn.textContent = hotspotsVisible ? 'Hotspots: Ein' : 'Hotspots: Aus';
+      btn.classList.toggle('active', hotspotsVisible);
+    }
+
+    // Clicking empty background while zoomed resets to overview
+    stageEl.addEventListener('click', () => {
+      if (currentKey !== 'all') selectStation('all');
+    });
+
+    // Keyboard navigation (Left/Right/Escape)
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && currentKey !== 'all') selectStation('all');
+    });
+
+    // Initialize default overview
+    selectStation('all');
   </script>
 </body>
 </html>

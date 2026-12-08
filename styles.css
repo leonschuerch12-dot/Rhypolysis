@@ -1195,3 +1195,116 @@ body {
     text-align: left;
   }
 }
+
+
+/* =========================================================
+   INTERACTIVE BLENDER VIDEO SIMULATION STAGE (ZOOM & HOTSPOTS)
+   ========================================================= */
+.video-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #d9dcdf;
+  cursor: zoom-in;
+  user-select: none;
+}
+
+.video-stage.is-zoomed {
+  cursor: zoom-out;
+}
+
+.video-zoom-layer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-origin: 50% 50%;
+  transform: scale(1);
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+              transform-origin 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.plant-video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  pointer-events: none;
+}
+
+.video-hotspot {
+  position: absolute;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background: rgba(194, 65, 12, 0.0);
+  cursor: pointer;
+  transition: border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+  padding: 0;
+  z-index: 4;
+}
+
+.video-stage.show-hotspots .video-hotspot {
+  border-color: rgba(194, 65, 12, 0.35);
+  background: rgba(194, 65, 12, 0.04);
+}
+
+.video-hotspot:hover,
+.video-hotspot:focus-visible {
+  border-color: #c2410c;
+  background: rgba(194, 65, 12, 0.12);
+  box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.18);
+  outline: none;
+}
+
+.video-hotspot.active {
+  border-color: #c2410c;
+  background: rgba(194, 65, 12, 0.06);
+  box-shadow: 0 0 0 2px rgba(194, 65, 12, 0.28);
+}
+
+.hotspot-badge {
+  position: absolute;
+  top: -11px;
+  left: 6px;
+  background: #141413;
+  color: #f6f4ef;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 2px 6px;
+  border-radius: 3px;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(3px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  pointer-events: none;
+}
+
+.video-stage.show-hotspots .hotspot-badge,
+.video-hotspot:hover .hotspot-badge,
+.video-hotspot.active .hotspot-badge {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.video-stage.is-zoomed .hotspot-badge {
+  opacity: 0 !important;
+}
+
+.video-stage.is-zoomed .video-hotspot:not(.active) {
+  border-color: transparent !important;
+  background: transparent !important;
+}
+
+.video-hint-pill {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(20, 20, 19, 0.12);
+  color: #52524e;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  padding: 5px 10px;
+  border-radius: 3px;
+}
